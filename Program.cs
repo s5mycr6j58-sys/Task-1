@@ -36,7 +36,7 @@ namespace Task_1
     }
 }
 /*serch:
-/*Standard Numeric Format Strings in C#
+Standard Numeric Format Strings in C#
 1) Why does the equation show $30.00?
 The format specifier C means Currency. It formats a number as a money amount. The expression X + Y equals 30 because 10 + 20 = 30.
 With the English (United States) culture, the C format adds the dollar sign and displays two digits after the decimal point, so the result is
@@ -51,7 +51,7 @@ Console.WriteLine($"Price: {price:N2}");
 Explanation: N means Number. It adds a thousands separator and shows 2 digits after the decimal point. Therefore, 12345.678 is
 displayed as 12,345.68 (rounded for display).
 Source: Microsoft Learn, “Standard numeric format strings” — learn.microsoft.com
-
+*/
 
 
 
